@@ -102,4 +102,101 @@ Fazer um programa que calcule a média de notas.
 Explorar bibliotecas Python, como NumPy ou Pandas.
 Trabalhar em pequenos projetos, como uma calculadora ou um jogo simples.
 Continuar aprendendo sobre algoritmos e estruturas de dados.
-Se quiser, posso elaborar um plano de estudo ou um exemplo prático mais detalhado. Que tipo de material ou ajuda você gostaria para começar? 😊
+
+# Usando IDES Python
+
+O uso de IDEs (Integrated Development Environments) pode facilitar muito o desenvolvimento em Python, especialmente para quem está começando. As IDEs oferecem ferramentas como destaque de sintaxe, depuração, auto-completar código, gerenciamento de pacotes e execução integrada.
+
+Aqui está uma visão geral para começar a usar IDEs com Python:
+
+1. Escolhendo a IDE
+Há várias IDEs disponíveis para Python. Aqui estão algumas das mais populares:
+
+IDLE: Já vem com o Python, ideal para iniciantes.
+PyCharm: IDE profissional com versão gratuita (Community Edition).
+Visual Studio Code (VS Code): Editor leve com extensões para Python.
+Jupyter Notebook: Ideal para análise de dados e aprendizado.
+Spyder: Focado em ciência de dados e matemática.
+Thonny: Simples e amigável para iniciantes.
+2. Instalando Python e IDE
+Instale o Python:
+
+Baixe do site oficial: https://www.python.org/.
+Certifique-se de marcar a opção "Add Python to PATH" durante a instalação.
+Instale a IDE:
+
+Baixe a IDE escolhida:
+[PyCharm](https://www.jetbrains.com/pycharm/)
+[VS Code](https://code.visualstudio.com/)
+[Thonny](https://thonny.org/)
+3. Configurando a IDE
+IDLE (Inclusa com Python)
+Abra o IDLE.
+Crie um novo arquivo: File > New File.
+Escreva seu código e salve com a extensão .py.
+Execute com F5 ou clicando em Run > Run Module.
+PyCharm
+Crie um novo projeto:
+Abra o PyCharm, clique em New Project.
+Escolha o diretório e o interpretador Python.
+Escreva seu código no editor.
+Execute clicando no botão de play ou com Shift + F10.
+Visual Studio Code
+Instale a extensão Python na aba de extensões.
+Abra uma pasta para o projeto: File > Open Folder.
+Crie um arquivo .py e escreva seu código.
+Execute o código com Ctrl + F5 (ou pelo terminal integrado).
+Jupyter Notebook
+Instale o Jupyter:
+bash
+Copiar
+Editar
+pip install notebook
+Inicie o Jupyter no terminal:
+bash
+Copiar
+Editar
+jupyter notebook
+Crie um novo notebook e escreva células de código.
+4. Escrevendo e Executando um Código
+Exemplo: Calculadora Simples
+python
+Copiar
+Editar
+# Calculadora simples
+def calcular():
+    print("Escolha a operação:")
+    print("1 - Adição")
+    print("2 - Subtração")
+    print("3 - Multiplicação")
+    print("4 - Divisão")
+
+    operacao = int(input("Digite o número da operação: "))
+
+    if operacao in [1, 2, 3, 4]:
+        num1 = float(input("Digite o primeiro número: "))
+        num2 = float(input("Digite o segundo número: "))
+
+        if operacao == 1:
+            print(f"Resultado: {num1 + num2}")
+        elif operacao == 2:
+            print(f"Resultado: {num1 - num2}")
+        elif operacao == 3:
+            print(f"Resultado: {num1 * num2}")
+        elif operacao == 4:
+            if num2 != 0:
+                print(f"Resultado: {num1 / num2}")
+            else:
+                print("Erro: Divisão por zero.")
+    else:
+        print("Operação inválida.")
+
+calcular()
+Escreva este código na sua IDE.
+Salve como calculadora.py.
+Execute para ver o programa em ação.
+5. Dicas ao usar IDEs
+Aproveite os atalhos: As IDEs possuem atalhos que ajudam a executar, depurar e navegar no código rapidamente.
+Use a documentação integrada: Algumas IDEs mostram explicações sobre funções ou métodos ao passar o mouse sobre eles.
+Personalize: Ajuste temas, fontes e atalhos para tornar o ambiente confortável.
+Explore depuração: Utilize breakpoints para entender como o código funciona passo a passo.
